@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    font-family: sans-serif;
+}
+
+.card {
+    width: 390px;
+    height: 844px;
+    border-radius: 30px;
+    background-color: #8C5CB3;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.img-google {
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+}
+
+.text-tittle {
+    margin-top: 90px;
+    margin-left: 70px;
+}
+
+.sign-google {
+    width: 306px;
+    height: 56px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 20px;
+    margin-left: 43px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 30px;
+}
+
+.text {
+    margin-top: 10px;
+    margin-left: 120px;
+}
+
+.input {
+    width: 306px;
+    height: 37px;
+    margin-top: 20px;
+    margin-left: 50px;
+    background-color: #fff;
+    border-radius: 30px;
+    padding: 10px;
+}
+
+
+.bottom{
+    display: flex;
+}
+.bottom-text{
+    margin-left: 30px;
+    margin-top: 20px;
+    color: #fff;
+}
+.btn{
+    margin-left: 220px;
+    margin-top: 50px;
+    border-radius: 40px;
+    width: 150px;
+    height:50px;
+    color: #fff;
+    background-color: #000;
+}
+.btn-text{
+    font-size: 14px;
+    margin-left: 220px;
+    margin-top: 10px;
+    color: #fff;
+}
+.login{
+    margin-left: 275px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+
